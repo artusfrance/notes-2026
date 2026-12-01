@@ -4349,14 +4349,18 @@
       "priceNote": "Adjugé 850 € ; honoraires 229,50 € ; frais Drouot Live 15,30 € ; total 1 094,80 € (bordereau n° A-847-127 du 30/11/2026). Acompte de 500 € versé par carte le 30/11/2026 — solde dû : 594,80 €. Bordereau archivé dans le dépôt : invoices/2026-11-29-lefloch-847-133-midavaine.pdf.",
       "delivery": "Enlèvement à organiser.",
       "location": "",
-      "photoSource": "Pas encore de photographie — à récupérer sur la page Drouot du lot (site autorisé dans l'environnement « notes-2026 ») ou à faire à réception.",
+      "photoSource": "Photographies de la maison de vente (vue de trois quarts, vue de face, signature), remises par le propriétaire le 1er décembre 2026.",
       "confidence": "confirme",
       "acquisition": "achat",
       "id": "2026-lefloch-847-133-midavaine",
       "title": "Atelier Midavaine (XXe siècle), table basse rectangulaire laquée or",
-      "origin": "Table basse rectangulaire, plateau en bois laqué or, socle rectangulaire laqué taupe (fentes, éclats et taches). Signée sur le plateau. 29 × 130 × 58,5 cm. Réf. catalogue A979-73.",
-      "photos": [],
-      "notice": "Table basse rectangulaire au plateau de bois laqué or sur socle laqué taupe, signée sur le plateau, acquise à la vente « Design » de la maison Le Floc'h (Saint-Cloud) le 29 novembre 2026.\n\nL'Atelier Midavaine, fondé à Paris en 1918-1919 par Louis Midavaine (1888-1978), est l'une des grandes maisons françaises de laque d'art ; son âge d'or coïncide avec l'Art déco. Le fils du fondateur, Jacques, dirige l'atelier à partir de 1969, puis sa petite-fille Anne depuis 1994 — la maison, labellisée Entreprise du Patrimoine Vivant, pratique toujours les techniques traditionnelles : apprêts à la colle de peau, laques, feuille d'or, sur meubles, paravents et boiseries.\n\nLe plateau laqué or situe cette table dans la production de mobilier de l'atelier, vraisemblablement du milieu du XXe siècle — une table comparable de Louis Midavaine, laquée noir et or (vers 1960), est passée chez Aguttes. La signature du plateau, à photographier à réception, précisera la période. État : fentes, éclats et taches signalés au catalogue sur le socle.",
+      "origin": "Table basse rectangulaire, plateau en bois laqué or (feuille d'or), socle rectangulaire laqué taupe (fentes, éclats et taches). Marque de l'atelier peinte à l'or sur le chant du plateau : monogramme « aM » et « MIDAVAINE ». 29 × 130 × 58,5 cm. Réf. catalogue A979-73.",
+      "photos": [
+        "2026-lefloch-847-133-midavaine.jpg",
+        "2026-lefloch-847-133-midavaine-face.jpg",
+        "2026-lefloch-847-133-midavaine-signature.jpg"
+      ],
+      "notice": "Table basse rectangulaire au plateau de bois laqué or sur socle laqué taupe, signée sur le plateau, acquise à la vente « Design » de la maison Le Floc'h (Saint-Cloud) le 29 novembre 2026.\n\nL'Atelier Midavaine, fondé à Paris en 1918-1919 par Louis Midavaine (1888-1978), est l'une des grandes maisons françaises de laque d'art ; son âge d'or coïncide avec l'Art déco. Le fils du fondateur, Jacques, dirige l'atelier à partir de 1969, puis sa petite-fille Anne depuis 1994 — la maison, labellisée Entreprise du Patrimoine Vivant, pratique toujours les techniques traditionnelles : apprêts à la colle de peau, laques, feuille d'or, sur meubles, paravents et boiseries.\n\nLe plateau laqué or situe cette table dans la production de mobilier de l'atelier, vraisemblablement du milieu du XXe siècle — une table comparable de Louis Midavaine, laquée noir et or (vers 1960), est passée chez Aguttes. Le chant du plateau porte la marque de l'atelier peinte à l'or : le monogramme « aM » surmontant « MIDAVAINE » en capitales — la griffe de la maison plutôt qu'une signature autographe de Louis Midavaine, ce qui oriente vers une production d'atelier de la seconde moitié du XXe siècle. Le plateau est doré à la feuille, posée en carreaux dont le réseau reste visible sous la laque. État : fentes, éclats et taches signalés au catalogue sur le socle.",
       "driveFolderId": "1eIhJvyRxQgm2g-5Wphavb42G69lV6Wp8",
       "driveFolderName": "2026-11 Le Floch vente 847 lot 133 - Midavaine - Table basse laquee",
       "driveUrl": "https://drive.google.com/drive/folders/1eIhJvyRxQgm2g-5Wphavb42G69lV6Wp8",
@@ -4364,7 +4368,7 @@
         {
           "label": "Fiche de la table basse",
           "kind": "Notice",
-          "url": "https://docs.google.com/document/d/1KCisLL5GjgqbRbFtPLz5S2nq8dIZ319whgRme_8VzJA/view"
+          "url": "https://docs.google.com/document/d/1skZ6H30oIvw4oRy9kvnA9p1je2q69RuVNmwb859h_XQ/view"
         },
         {
           "label": "Page du lot sur drouot.com",
@@ -4372,7 +4376,7 @@
           "url": "https://drouot.com/fr/l/35769430-atelier-midavaine-xxe-siecle-table-basse-rectangulaire-le"
         }
       ],
-      "todo": "Solder le bordereau (594,80 €) ; organiser l'enlèvement ; récupérer les photos de la page Drouot (prochaine session, site autorisé) ; photographier la signature à réception ; verser le PDF du bordereau dans le dossier Drive."
+      "todo": "Solder le bordereau (594,80 €) ; organiser l'enlèvement ; vérifier l'état à réception ; verser photos et bordereau PDF dans le dossier Drive ; préciser la datation auprès de l'Atelier Midavaine (archives de la maison)."
     }
   ],
   "aVerifier": [

@@ -95,7 +95,7 @@ dessous :
   au-delà de `WARN_LIMIT` (8 Mo). Chaque construction annonce la marge restante
   en nombre de photos.
 
-Au 30 novembre 2026 : 103 entrées, 5,7 Mo, 93 photos, 274 documents liés. Les photos sont
+Au 1er décembre 2026 : 103 entrées, 5,7 Mo, 94 photos, 274 documents liés. Les photos sont
 descendues à 700 px automatiquement pour tenir le budget.
 
 Les objets sortis de la collection — offerts, revendus, acquis pour un tiers —
