@@ -4377,6 +4377,65 @@
         }
       ],
       "todo": "Solder le bordereau (594,80 €) ; organiser l'enlèvement ; vérifier l'état à réception ; verser photos et bordereau PDF dans le dossier Drive ; préciser la datation auprès de l'Atelier Midavaine (archives de la maison)."
+    },
+    {
+      "category": "Archéologie",
+      "house": "Galerie Zacke (SZA Versteigerungen)",
+      "city": "Vienne",
+      "sale": "Fine Asian Art Holiday Sale (HS1226)",
+      "saleDate": "2026-12-15",
+      "lot": "167",
+      "price": 6500,
+      "currency": "EUR",
+      "priceNote": "Adjugé 6 500 € ; TVA 13 % sur le marteau 845 € ; commission 1 950 € ; total 9 295 €, réglé par virement international le 16/12/2026 (facture n° 37352, réf. client W37672, solde 0 €). Facture archivée dans le dépôt : invoices/2026-12-15-zacke-37352-disque-bi.pdf.",
+      "delivery": "Transport à organiser (11,8 kg sans le socle).",
+      "location": "",
+      "photoSource": "Photographies du catalogue Zacke, versées par le propriétaire dans le dossier Drive New/BI (décembre 2026).",
+      "confidence": "confirme",
+      "acquisition": "achat",
+      "id": "2026-zacke-37352-167",
+      "title": "Chine, culture de Liangzhu, disque bi en jade vert sombre, 48,5 cm",
+      "origin": "Disque bi en jade (néphrite) vert sombre à inclusions brun clair et sombres, perforation centrale forée des deux faces. Culture de Liangzhu, 3200-2300 av. J.-C. Diam. 48,5 cm ; 11,8 kg (15,2 kg et 55,8 cm avec le socle métallique associé). Certificat du Dr Gu Fang (28/01/2008). Provenance : collection particulière, New York.",
+      "photos": [
+        "2026-zacke-37352-167.jpg"
+      ],
+      "notice": "Disque bi en jade vert sombre nuagé d'inclusions brun clair, percé au centre d'une ouverture forée des deux faces qui conserve ses traces de découpe — un disque de 48,5 cm de diamètre pour 11,8 kg : une taille exceptionnelle, les plus grands bi répertoriés dépassant rarement 30 cm et la plupart se tenant entre 10 et 20 cm.\n\nLe bi et le cong (cylindre carré) forment le couple rituel essentiel des sépultures d'élite de la culture de Liangzhu, qui fleurit dans le delta du Yangzi de la fin du IVe à la fin du IIIe millénaire avant notre ère — l'une des plus brillantes civilisations néolithiques chinoises. Selon la lecture classique, le bi symbolise le ciel et le cong la terre.\n\nL'authenticité et la datation sont garanties par le certificat signé et notarié du Dr Gu Fang (28 janvier 2008), Senior Fellow de l'Académie chinoise des sciences sociales et l'une des grandes autorités mondiales sur les jades chinois, qui qualifie la pièce « de qualité notablement bonne ». Comparaisons muséales (notice Zacke) : National Palace Museum de Taipei (38-39 cm), British Museum, ancienne collection Hotung (34,2 cm), Cleveland Museum of Art (32 cm). Ventes comparables, pour des disques nettement plus petits : Bonhams Hong Kong 2022, 33,5 cm, ≈ 162 000 € ; Christie's New York 2009, 34,1 cm, ≈ 275 000 €.",
+      "driveFolderId": "1GZB125LZOXP_g6Rnrpv9N4K_gVkEP_Om",
+      "driveFolderName": "2026-12 Zacke HS1226 lot 167 - Disque bi en jade - Culture de Liangzhu",
+      "driveUrl": "https://drive.google.com/drive/folders/1GZB125LZOXP_g6Rnrpv9N4K_gVkEP_Om",
+      "driveDocs": [
+        {
+          "label": "Fiche du disque bi",
+          "kind": "Notice",
+          "url": "https://docs.google.com/document/d/1Ast0XrV0DeGob1OqwXPdW7p0pNX4OUW9VBUxCNbiYf4/view"
+        },
+        {
+          "label": "Facture Zacke n° 37352",
+          "kind": "Facture",
+          "url": "https://drive.google.com/file/d/1yDXVOg1PdwN5hCL4Vs8isYFwbGEVoklQ/view"
+        },
+        {
+          "label": "Notice du lot 167 (catalogue)",
+          "kind": "Notice",
+          "url": "https://drive.google.com/file/d/1UPQrb7NqRwPa8T2gcuThREnrVKhB0Pys/view"
+        },
+        {
+          "label": "Certificat Gu Fang (28/01/2008)",
+          "kind": "Certificat",
+          "url": "https://drive.google.com/file/d/1N7q8TLlA4AtcmxMWqWqV9RyLkPr85cqY/view"
+        },
+        {
+          "label": "Vue principale",
+          "kind": "Photo",
+          "url": "https://drive.google.com/file/d/1-GakonDk2MWmx3skRuf2khAfZxSD7GMO/view"
+        },
+        {
+          "label": "Comparaisons de littérature",
+          "kind": "Notice",
+          "url": "https://drive.google.com/file/d/1KoAaUh5Lj99nQ_MZSXP-YgLvkl5Rippm/view"
+        }
+      ],
+      "todo": "Déplacer le contenu de New/BI dans le dossier ARTS (le connecteur ne peut pas le faire) ; organiser le transport ; conserver l'original du certificat Gu Fang à réception."
     }
   ],
   "aVerifier": [
