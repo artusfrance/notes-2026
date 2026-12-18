@@ -4390,7 +4390,7 @@
       "priceNote": "Adjugé 6 500 € ; TVA 13 % sur le marteau 845 € ; commission 1 950 € ; total 9 295 €, réglé par virement international le 16/12/2026 (facture n° 37352, réf. client W37672, solde 0 €). Facture archivée dans le dépôt : invoices/2026-12-15-zacke-37352-disque-bi.pdf.",
       "delivery": "Transport à organiser (11,8 kg sans le socle).",
       "location": "",
-      "photoSource": "Photographies du catalogue Zacke, versées par le propriétaire dans le dossier Drive New/BI (décembre 2026).",
+      "photoSource": "Photographies du catalogue Zacke, rangées dans le dossier Drive de l'objet (18 décembre 2026).",
       "confidence": "confirme",
       "acquisition": "achat",
       "id": "2026-zacke-37352-167",
@@ -4407,7 +4407,7 @@
         {
           "label": "Fiche du disque bi",
           "kind": "Notice",
-          "url": "https://docs.google.com/document/d/1Ast0XrV0DeGob1OqwXPdW7p0pNX4OUW9VBUxCNbiYf4/view"
+          "url": "https://docs.google.com/document/d/11snqIiG9ZbCSFof14M71IlB1XS6nqIW4FrXrG3J3TWk/view"
         },
         {
           "label": "Facture Zacke n° 37352",
@@ -4435,7 +4435,7 @@
           "url": "https://drive.google.com/file/d/1KoAaUh5Lj99nQ_MZSXP-YgLvkl5Rippm/view"
         }
       ],
-      "todo": "Déplacer le contenu de New/BI dans le dossier ARTS (le connecteur ne peut pas le faire) ; organiser le transport ; conserver l'original du certificat Gu Fang à réception."
+      "todo": "Organiser le transport (11,8 kg) ; conserver l'original du certificat Gu Fang à réception."
     }
   ],
   "aVerifier": [
