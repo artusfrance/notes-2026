@@ -171,7 +171,9 @@
       "gmailThreadId": "19f4c362f0ff25c1",
       "delivery": "DHL 3644985691 — livré le 25/08/2026",
       "location": "",
-      "photos": [],
+      "photos": [
+        "2026-zacke-35280-1150.jpg"
+      ],
       "confidence": "confirme",
       "notice": "Peinture en rouleau (kakemono) à suspendre dans le tokonoma et à changer au fil des saisons — un intérieur japonais ne montre qu'une œuvre à la fois. Encre, aquarelle et gouache sur soie, fin de l'époque d'Edo à Meiji, XIXe siècle. Le sujet relève du kachōga, le genre « fleurs et oiseaux » venu de Chine : le magnolia, qui fleurit avant d'avoir ses feuilles, y annonce le printemps ; les martins apportent la note vivante et familière qu'affectionne ce répertoire. Adjugée 1 000 € le 21 juillet 2026, sur la même facture que l'Amida de Kamakura.",
       "driveFolderId": "1z7xg13AzsMcJiokiWhi1xMQXk73MH7Dk",
@@ -184,7 +186,9 @@
           "url": "https://drive.google.com/file/d/1PSfO8wMP4KAqW__PE2kkyJVWWyE9zCf0/view"
         }
       ],
-      "acquisition": "achat"
+      "acquisition": "achat",
+      "photoSource": "Photographie remise par le propriétaire le 18 décembre 2026.",
+      "todo": "Remplacer la photographie (miniature de 150 × 400 px) par un cliché en haute résolution du rouleau déployé."
     },
     {
       "id": "2026-zacke-35233-429",
